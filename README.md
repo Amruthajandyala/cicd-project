@@ -114,27 +114,29 @@ Add these in **Repo -> Settings -> Secrets and variables -> Actions**:
 
 ### GitHub Actions: successful pipeline run
 
-![Pipeline success](images/pipeline-success.png)
+![Pipeline success]<img width="959" height="507" alt="Screenshot 2026-12-09 214909" src="https://github.com/user-attachments/assets/67427efc-e5d4-458c-8afe-c244f3ac0e11" />
+
+
 
 ### Flask app: version 1
 
-![App v1](images/app-v1.png)
+![App v1]<img width="959" height="503" alt="Screenshot 2026-12-09 215924" src="https://github.com/user-attachments/assets/bc968a16-6f7b-4943-8ec6-dc4bff83486f" />
+
 
 ### Flask app: version 2 (after an automatic deployment)
 
-![App v2](images/app-v2.png)
+![App v2]<img width="959" height="507" alt="Screenshot 2026-12-09 214959" src="https://github.com/user-attachments/assets/2d408d5e-1bef-431a-a21b-6ff94209d353" />
+
 
 ### Docker Hub: pushed image
 
-![Docker Hub](images/dockerhub.png)
+![Docker Hub]<img width="959" height="436" alt="Screenshot 2026-12-09 220130" src="https://github.com/user-attachments/assets/1a1e04b3-b703-4d92-8a42-0f74ec393367" />
+
 
 ### AWS EC2: running instance
 
-![EC2 instance](images/ec2.png)
+![EC2 instance]<img width="956" height="435" alt="Screenshot 2026-12-09 215137" src="https://github.com/user-attachments/assets/24dae8ad-daff-4e8a-ab63-e94a45513dc2" />
 
-## Demo Video
-
-Watch the demo: [Add your YouTube or Google Drive link here]
 
 ## Project Outcome
 
